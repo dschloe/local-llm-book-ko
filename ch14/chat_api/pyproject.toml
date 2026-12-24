@@ -1,0 +1,19 @@
+[project]
+name = "chat-api"
+version = "0.1.0"
+description = "OpenAI 호환 채팅 API 앞단 서비스"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.32",
+    "httpx>=0.27",
+    "pydantic>=2.9",
+    "pytest>=8.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

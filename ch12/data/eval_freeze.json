@@ -1,0 +1,9 @@
+{
+  "frozen_at": "2026-12-23T10:03:05+09:00",
+  "note": "DPO와 KTO를 한 번도 돌리기 전에 고정함",
+  "scoring": "54710e723e55c514a4f230172281b51ddec2201584c58fee543c0ed65641271f",
+  "val": "86c29a16317f11bf1ff10d43c3e9a0bcc4131e5867db2cc820af8ab6a8ddc23a",
+  "val_hard": "e7111bb160d2dceab6ad0cacd84ba77af1df1a1c193ff3ac41f3a966f3a99dd9",
+  "eval_holdout": "cf75b27254ec2f32a7010e5d9ac68e13b92b6bc659bda37080b8b8c7845f44c9",
+  "eval_hard": "aafe80eeddd7f655027a7f34b43780cabcfe3a2687278f8d33f303bd553bca7c"
+}

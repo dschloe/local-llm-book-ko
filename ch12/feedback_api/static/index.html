@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title>다온테크 응답 비교</title>
+  <style>
+    body { font-family: sans-serif; max-width: 880px; margin: 24px auto; }
+    textarea { width: 100%; height: 120px; }
+    .row { display: flex; gap: 16px; }
+    .card { flex: 1; border: 1px solid #ccc; padding: 12px; min-height: 120px; white-space: pre-wrap; }
+    button { margin: 8px 8px 0 0; }
+  </style>
+</head>
+<body>
+  <h1>다온테크 응답 비교</h1>
+  <p>규정 문단과 질문을 넣고 두 응답 중 나은 쪽을 고름</p>
+  <label>어댑터
+    <select id="adapter"></select>
+  </label>
+  <textarea id="prompt" placeholder="규정 번호, 문단, 질문을 넣음"></textarea>
+  <div>
+    <button id="btn-compare">두 응답 만들기</button>
+    <button id="btn-generate">한 응답 만들기</button>
+  </div>
+  <div class="row">
+    <div>
+      <h2>왼쪽</h2>
+      <div class="card" id="left"></div>
+      <button id="pick-left">왼쪽이 나음</button>
+      <button id="like-left">좋아요</button>
+      <button id="dislike-left">싫어요</button>
+    </div>
+    <div>
+      <h2>오른쪽</h2>
+      <div class="card" id="right"></div>
+      <button id="pick-right">오른쪽이 나음</button>
+      <button id="like-right">좋아요</button>
+      <button id="dislike-right">싫어요</button>
+    </div>
+  </div>
+  <div>
+    <button id="pick-similar">비슷함</button>
+    <button id="pick-both-bad">둘 다 나쁨</button>
+  </div>
+  <p id="status"></p>
+  <script>
+    const promptEl = document.getElementById("prompt");
+    const adapterEl = document.getElementById("adapter");
+    const leftEl = document.getElementById("left");
+    const rightEl = document.getElementById("right");
+    const statusEl = document.getElementById("status");
+    let compareId = null;
+    let leftId = null;
+    let rightId = null;
+    let singleId = null;
+
+    function setText(el, value) {
+      el.textContent = value == null ? "" : String(value);
+    }
+
+    async function loadAdapters() {
+      const res = await fetch("/adapters");
+      const data = await res.json();
+      adapterEl.replaceChildren();
+      (data.adapters || []).forEach((name) => {
+        const opt = document.createElement("option");
+        opt.value = name;
+        opt.textContent = name;
+        if (name === data.current) opt.selected = true;
+        adapterEl.appendChild(opt);
+      });
+    }
+
+    async function post(url, body) {
+      const res = await fetch(url, {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify(body),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        const msg = data.error && data.error.message ? data.error.message : "요청 실패";
+        throw new Error(msg);
+      }
+      return data;
+    }
+
+    document.getElementById("btn-compare").onclick = async () => {
+      try {
+        statusEl.textContent = "생성 중";
+        const data = await post("/compare", {prompt: promptEl.value, adapter: adapterEl.value});
+        compareId = data.compare_id;
+        leftId = data.left_id;
+        rightId = data.right_id;
+        singleId = null;
+        setText(leftEl, data.left);
+        setText(rightEl, data.right);
+        statusEl.textContent = "비교 번호 " + compareId;
+      } catch (err) {
+        statusEl.textContent = err.message;
+      }
+    };
+
+    document.getElementById("btn-generate").onclick = async () => {
+      try {
+        statusEl.textContent = "생성 중";
+        const data = await post("/generate", {prompt: promptEl.value, adapter: adapterEl.value});
+        singleId = data.response_id;
+        leftId = data.response_id;
+        rightId = null;
+        setText(leftEl, data.text);
+        setText(rightEl, "");
+        compareId = null;
+        statusEl.textContent = "한 응답을 만듦. 응답 번호 " + singleId;
+      } catch (err) {
+        statusEl.textContent = err.message;
+      }
+    };
+
+    async function pick(side) {
+      if (!compareId) { statusEl.textContent = "먼저 두 응답을 만듦"; return; }
+      try {
+        await post("/compare/choice", {compare_id: compareId, picked: side, source: "human"});
+        statusEl.textContent = side + " 쪽을 저장함";
+      } catch (err) {
+        statusEl.textContent = err.message;
+      }
+    }
+
+    async function vote(side, value) {
+      const responseId = side === "left" ? leftId : rightId;
+      if (!responseId) { statusEl.textContent = "먼저 응답을 만듦"; return; }
+      try {
+        await post("/feedback", {response_id: responseId, vote: value});
+        statusEl.textContent = value + " 저장함";
+      } catch (err) {
+        statusEl.textContent = err.message;
+      }
+    }
+
+    document.getElementById("pick-left").onclick = () => pick("left");
+    document.getElementById("pick-right").onclick = () => pick("right");
+    document.getElementById("pick-similar").onclick = () => pick("similar");
+    document.getElementById("pick-both-bad").onclick = () => pick("both_bad");
+    document.getElementById("like-left").onclick = () => vote("left", "like");
+    document.getElementById("dislike-left").onclick = () => vote("left", "dislike");
+    document.getElementById("like-right").onclick = () => vote("right", "like");
+    document.getElementById("dislike-right").onclick = () => vote("right", "dislike");
+    adapterEl.onchange = async () => {
+      try {
+        await post("/adapters", {name: adapterEl.value});
+        statusEl.textContent = "어댑터를 바꿈";
+      } catch (err) {
+        statusEl.textContent = err.message;
+      }
+    };
+    loadAdapters();
+  </script>
+</body>
+</html>

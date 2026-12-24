@@ -1,0 +1,9 @@
+[project]
+name = "airgap-tools"
+version = "0.1.0"
+description = "폐쇄망 반입 파일 목록, 해시 검증, 휠 라이선스 표"
+requires-python = ">=3.13,<3.14"
+dependencies = []
+
+[tool.uv]
+package = false

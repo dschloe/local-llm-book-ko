@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# 모델·대용량 데이터 (scripts/로 내려받음)
+models/
+*.gguf
+*.safetensors
+*.bin
+data/raw/
+
+# 비밀값
+.env
+*.key
+
+# OS·편집기
+.DS_Store
+Thumbs.db
+.vscode/
+
+# 노트북이 다시 만드는 산출물
+ch*/output/
+appendix_*/output/

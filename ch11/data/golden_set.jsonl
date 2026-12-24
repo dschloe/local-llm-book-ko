@@ -1,0 +1,30 @@
+{"id": "q01", "question": "입사 1년이 지난 직원의 연차휴가는 며칠인가", "context": "한빛테크 취업규칙: 입사 후 1년이 지난 직원에게 연차휴가 15일을 부여함", "answer": "15일", "scoring_method": "normalized", "qtype": "수치"}
+{"id": "q02", "question": "연차휴가는 최대 며칠까지 늘어나는가", "context": "연차휴가는 근속 3년마다 1일씩 늘고 최대 25일임", "answer": "25일", "scoring_method": "exact", "qtype": "수치"}
+{"id": "q03", "question": "반차는 며칠로 계산하는가", "context": "오전반차와 오후반차는 각각 0.5일로 계산함", "answer": "0.5일", "scoring_method": "exact", "qtype": "수치"}
+{"id": "q04", "question": "병가는 1년에 며칠까지 쓸 수 있는가", "context": "병가는 연 10일까지 쓸 수 있고 3일 이상이면 진단서를 냄", "answer": "10일", "scoring_method": "exact", "qtype": "수치"}
+{"id": "q05", "question": "병가 3일 이상이면 무엇을 내야 하는가", "context": "병가는 연 10일까지 쓸 수 있고 3일 이상이면 진단서를 냄", "answer": "진단서", "scoring_method": "normalized", "qtype": "사실"}
+{"id": "q06", "question": "본인 결혼 경조사 휴가는 며칠인가", "context": "경조사 휴가: 본인 결혼 5일, 부모 사망 5일, 자녀 결혼 1일", "answer": "5일", "scoring_method": "exact", "qtype": "수치"}
+{"id": "q07", "question": "자녀가 결혼하면 경조사 휴가는 며칠인가", "context": "경조사 휴가: 본인 결혼 5일, 부모 사망 5일, 자녀 결혼 1일", "answer": "1일", "scoring_method": "exact", "qtype": "수치"}
+{"id": "q08", "question": "재택근무는 주에 며칠까지 가능한가", "context": "재택근무는 주 2일까지 가능하고 기본 요일은 화요일과 목요일임", "answer": "2일", "scoring_method": "exact", "qtype": "수치"}
+{"id": "q09", "question": "재택근무 기본 요일은 언제인가", "context": "재택근무는 주 2일까지 가능하고 기본 요일은 화요일과 목요일임", "answer": "화요일과 목요일", "scoring_method": "token_f1", "qtype": "사실"}
+{"id": "q10", "question": "코어타임은 몇 시부터 몇 시까지인가", "context": "코어타임은 오전 10시부터 오후 4시까지임. 이 시간에는 자리에 있어야 함", "answer": "오전 10시부터 오후 4시까지", "scoring_method": "token_f1", "qtype": "사실"}
+{"id": "q11", "question": "평일 야근은 몇 시 이후 금지인가", "context": "야근은 팀장 사전 승인이 필요하고 평일 22시 이후에는 금지함", "answer": "22시", "scoring_method": "normalized", "qtype": "수치"}
+{"id": "q12", "question": "야근을 하려면 누구의 사전 승인이 필요한가", "context": "야근은 팀장 사전 승인이 필요하고 평일 22시 이후에는 금지함", "answer": "팀장", "scoring_method": "normalized", "qtype": "사실"}
+{"id": "q13", "question": "야근 식대는 얼마인가", "context": "평일 야근을 하면 식대 15000원을 지급함", "answer": "15000원", "scoring_method": "normalized", "qtype": "수치"}
+{"id": "q14", "question": "국내 출장 숙박비 한도는 1박에 얼마인가", "context": "국내 출장 숙박비는 1박 120000원까지 정산함", "answer": "120000원", "scoring_method": "normalized", "qtype": "수치"}
+{"id": "q15", "question": "노트북을 사옥 밖으로 가져가려면 어느 팀 승인이 필요한가", "context": "노트북을 사옥 밖으로 반출하려면 보안팀 승인을 받아야 함", "answer": "보안팀", "scoring_method": "normalized", "qtype": "절차"}
+{"id": "q16", "question": "개인 USB를 사내에 반입할 수 있는가", "context": "개인 USB 저장장치는 사내 반입을 금지함", "answer": "아니오", "scoring_method": "exact", "qtype": "예아니오"}
+{"id": "q17", "question": "계정 비밀번호는 며칠마다 바꿔야 하는가", "context": "업무 계정 비밀번호는 90일마다 변경해야 함", "answer": "90일", "scoring_method": "exact", "qtype": "수치"}
+{"id": "q18", "question": "회의실은 한 번에 최대 몇 시간까지 예약하는가", "context": "회의실 예약은 한 번에 최대 2시간임. 시작 10분 전까지 취소할 수 있음", "answer": "2시간", "scoring_method": "exact", "qtype": "수치"}
+{"id": "q19", "question": "회의실 예약은 시작 몇 분 전까지 취소할 수 있는가", "context": "회의실 예약은 한 번에 최대 2시간임. 시작 10분 전까지 취소할 수 있음", "answer": "10분", "scoring_method": "exact", "qtype": "수치"}
+{"id": "q20", "question": "필수 보안교육은 1년에 몇 회인가", "context": "모든 직원은 해마다 필수 보안교육을 1회 이수해야 함", "answer": "1회", "scoring_method": "exact", "qtype": "수치"}
+{"id": "q21", "question": "다른 회사 일을 겸하려면 어떤 승인이 필요한가", "context": "겸업은 인사팀의 사전 서면 승인이 있어야 함", "answer": "인사팀의 사전 서면 승인", "scoring_method": "token_f1", "qtype": "절차"}
+{"id": "q22", "question": "연차휴가를 쓰려면 며칠 전에 신청해야 하는가", "context": "연차휴가는 사용일 3일 전까지 그룹웨어로 신청함", "answer": "3일 전", "scoring_method": "normalized", "qtype": "절차"}
+{"id": "q23", "question": "신입 수습 기간은 몇 개월인가", "context": "신입 직원 수습 기간은 3개월임. 수습 중에도 연차는 근로기준을 따름", "answer": "3개월", "scoring_method": "exact", "qtype": "수치"}
+{"id": "q24", "question": "점심시간은 몇 시부터 몇 시까지인가", "context": "점심시간은 오후 12시부터 오후 1시까지임", "answer": "오후 12시부터 오후 1시까지", "scoring_method": "token_f1", "qtype": "사실"}
+{"id": "q25", "question": "육아휴직은 최대 몇 개월인가", "context": "병가는 연 10일까지 쓸 수 있고 3일 이상이면 진단서를 냄. 연차휴가는 입사 1년 뒤 15일임", "answer": "문맥에 없음", "scoring_method": "rule", "qtype": "문맥없음"}
+{"id": "q26", "question": "직원 주차장은 무료인가", "context": "재택근무는 주 2일까지 가능하고 기본 요일은 화요일과 목요일임", "answer": "문맥에 없음", "scoring_method": "rule", "qtype": "문맥없음"}
+{"id": "q27", "question": "우리사주 제도가 있는가", "context": "겸업은 인사팀의 사전 서면 승인이 있어야 함. 신입 직원 수습 기간은 3개월임", "answer": "문맥에 없음", "scoring_method": "rule", "qtype": "문맥없음"}
+{"id": "q28", "question": "해외 출장 항공권은 어느 좌석 등급인가", "context": "국내 출장 숙박비는 1박 120000원까지 정산함. 평일 야근을 하면 식대 15000원을 지급함", "answer": "문맥에 없음", "scoring_method": "rule", "qtype": "문맥없음"}
+{"id": "q29", "question": "반려동물을 사무실에 데려올 수 있는가", "context": "개인 USB 저장장치는 사내 반입을 금지함", "answer": "문맥에 없음", "scoring_method": "rule", "qtype": "문맥없음"}
+{"id": "q30", "question": "창립기념일 휴무일은 며칠인가", "context": "경조사 휴가: 본인 결혼 5일, 부모 사망 5일, 자녀 결혼 1일", "answer": "문맥에 없음", "scoring_method": "rule", "qtype": "문맥없음"}

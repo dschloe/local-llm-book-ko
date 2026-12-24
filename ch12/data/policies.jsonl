@@ -1,0 +1,192 @@
+{"article_id": "DAON-HR-01", "split": "train", "paragraph": "다온테크 정규직의 입사 1년 차 연차는 15일임. 쓰지 않은 연차는 다음 해로 최대 5일까지 이월함."}
+{"article_id": "DAON-HR-02", "split": "train", "paragraph": "재택근무는 주 2회까지 신청할 수 있음. 신청은 전날 18시까지 팀 게시판에 올림."}
+{"article_id": "DAON-HR-03", "split": "train", "paragraph": "병가는 연 10일이며 진단서가 있으면 추가 5일을 쓸 수 있음. 3일 이상이면 진단서를 냄."}
+{"article_id": "DAON-HR-04", "split": "train", "paragraph": "초과근무는 사전 승인이 필요함. 평일 초과근무 수당은 통상임금의 1.5배임."}
+{"article_id": "DAON-HR-05", "split": "train", "paragraph": "신규 입사자는 수습 기간 3개월을 거침. 수습 중 평가는 입사 후 80일째에 함."}
+{"article_id": "DAON-HR-06", "split": "train", "paragraph": "경조사 휴가는 본인 결혼 5일, 부모 사망 5일임. 신청은 인사팀에 서면으로 함."}
+{"article_id": "DAON-IT-01", "split": "train", "paragraph": "업무용 노트북은 자리 비움 5분 뒤 자동 잠금됨. 비밀번호는 90일마다 바꿈."}
+{"article_id": "DAON-IT-02", "split": "train", "paragraph": "외부 메일로 고객 자료를 보낼 때는 팀장 승인과 암호화가 필요함. 개인 클라우드 업로드는 금지함."}
+{"article_id": "DAON-IT-03", "split": "train", "paragraph": "사내망 VPN은 출장 중에만 씀. VPN 계정은 정보보안팀이 발급함."}
+{"article_id": "DAON-IT-04", "split": "train", "paragraph": "분실한 노트북은 발견한 즉시가 아니라 인지한 즉시 보안팀에 신고함. 신고 기한은 인지 후 2시간임."}
+{"article_id": "DAON-FIN-01", "split": "train", "paragraph": "국내 출장 숙박비 한도는 1박 12만 원임. 영수증은 돌아온 뒤 5영업일 안에 냄."}
+{"article_id": "DAON-FIN-02", "split": "train", "paragraph": "법인카드는 업무 용도로만 씀. 개인 사용이 확인되면 해당 금액을 급여에서 뺌."}
+{"article_id": "DAON-FIN-03", "split": "train", "paragraph": "소모품 구매는 건당 5만 원 이하면 팀장이, 그 이상이면 본부장이 승인함."}
+{"article_id": "DAON-FIN-04", "split": "train", "paragraph": "교육비는 연 80만 원까지 지원함. 수료증을 낸 달에 지급함."}
+{"article_id": "DAON-SEC-01", "split": "train", "paragraph": "방문객은 1층에서 방문증을 받음. 방문증 없이 3층 이상에 올라갈 수 없음."}
+{"article_id": "DAON-SEC-02", "split": "train", "paragraph": "문서 파쇄는 보안 문서고에서만 함. 개인 파쇄기는 쓰지 않음."}
+{"article_id": "DAON-SEC-03", "split": "train", "paragraph": "출입카드 분실 시 당일 안에 총무팀에 알림. 재발급 수수료는 1만 원임."}
+{"article_id": "DAON-OPS-01", "split": "train", "paragraph": "회의실은 최대 2시간까지 예약함. 시작 10분 전까지 쓰지 않으면 예약이 풀림."}
+{"article_id": "DAON-OPS-02", "split": "train", "paragraph": "택배는 1층 안내 데스크에서 받음. 냉장 택배는 당일 18시까지 찾아감."}
+{"article_id": "DAON-OPS-03", "split": "train", "paragraph": "사무용 의자는 총무팀에 신청함. 고장 신고는 당일 처리 요청이 기본임."}
+{"article_id": "DAON-PRD-01", "split": "train", "paragraph": "배포는 화요일과 목요일 15시에만 함. 긴급 배포는 당직 개발 리더 승인이 필요함."}
+{"article_id": "DAON-PRD-02", "split": "train", "paragraph": "장애 1등급은 서비스 전체가 멈춘 경우임. 1등급은 10분 안에 상황방에 알림."}
+{"article_id": "DAON-PRD-03", "split": "train", "paragraph": "코드 리뷰는 작성자가 아닌 동료 1명 이상이 승인해야 함. 본인 승인은 인정하지 않음."}
+{"article_id": "DAON-PRD-04", "split": "train", "paragraph": "실험 기능 플래그는 기본값이 꺼짐임. 켜려면 제품 책임자 확인이 필요함."}
+{"article_id": "DAON-HR-11", "split": "val", "paragraph": "시차출퇴근은 출근 시각을 8시에서 10시 사이로 고름. 코어타임은 10시부터 16시까지임."}
+{"article_id": "DAON-HR-12", "split": "val", "paragraph": "동호회 지원금은 분기당 20만 원임. 회원 명단이 5명 이상이어야 함."}
+{"article_id": "DAON-IT-11", "split": "val", "paragraph": "화면 보호기는 3분으로 설정함. 공용 PC에는 개인 계정을 저장하지 않음."}
+{"article_id": "DAON-IT-12", "split": "val", "paragraph": "오픈소스 도입은 라이선스 검토 뒤에 함. GPL 계열은 법무팀 확인이 필요함."}
+{"article_id": "DAON-FIN-11", "split": "val", "paragraph": "접대비 1회 한도는 30만 원임. 참석자 이름을 영수증 뒤에 적음."}
+{"article_id": "DAON-SEC-11", "split": "val", "paragraph": "서버실 출입은 사전 등록자만 가능함. 휴대전화는 입구 보관함에 둠."}
+{"article_id": "DAON-OPS-11", "split": "val", "paragraph": "탕비실 냉장고 음식은 매주 금요일 17시에 비움. 이름 없는 음식도 함께 비움."}
+{"article_id": "DAON-PRD-11", "split": "val", "paragraph": "로그 보관 기간은 180일임. 개인정보가 있는 로그는 30일 뒤 가명 처리함."}
+{"article_id": "DAON-HR-21", "split": "eval", "paragraph": "배우자 출산 휴가는 20일이며 출산일부터 90일 안에 씀. 분할은 한 번만 허용함."}
+{"article_id": "DAON-HR-22", "split": "eval", "paragraph": "안식월은 근속 7년마다 1개월임. 신청은 시작 60일 전에 함."}
+{"article_id": "DAON-IT-21", "split": "eval", "paragraph": "업무 메신저 파일은 14일 뒤 자동 삭제됨. 중요 파일은 문서고에 따로 옮김."}
+{"article_id": "DAON-IT-22", "split": "eval", "paragraph": "관리자 권한은 최대 8시간만 빌려 줌. 끝나면 자동으로 회수됨."}
+{"article_id": "DAON-FIN-21", "split": "eval", "paragraph": "해외 출장 일비는 하루 7만 원임. 기내식만 먹은 날은 일비의 절반을 줌."}
+{"article_id": "DAON-FIN-22", "split": "eval", "paragraph": "세금계산서는 발행일부터 10일 안에 회계팀에 냄. 전자 파일도 인정함."}
+{"article_id": "DAON-SEC-21", "split": "eval", "paragraph": "노트북 반출은 보안 스티커가 있을 때만 허용함. 스티커 없으면 1층에서 제지함."}
+{"article_id": "DAON-SEC-22", "split": "eval", "paragraph": "야간 잔류는 22시 이후 팀장 확인이 필요함. 확인 없이 남으면 다음 날 소명서를 냄."}
+{"article_id": "DAON-OPS-21", "split": "eval", "paragraph": "공유 자전거는 업무 시간 중에만 씀. 반납은 지하 1층 거치대에 함."}
+{"article_id": "DAON-OPS-22", "split": "eval", "paragraph": "명함은 입사 후 10일 안에 신청함. 추가 인쇄는 본인 부담임."}
+{"article_id": "DAON-PRD-21", "split": "eval", "paragraph": "고객 장애 공지는 확인 후 30분 안에 상태 페이지에 올림. 원인을 몰라도 영향 범위는 공지에 씀."}
+{"article_id": "DAON-PRD-22", "split": "eval", "paragraph": "데이터 삭제 요청은 본인 확인 뒤 7일 안에 처리함. 처리 결과는 요청자에게 메일로 알림."}
+{"article_id": "DAON-HR-07", "split": "train", "paragraph": "육아휴직은 자녀 1명당 최대 1년임. 시작 30일 전에 인사팀에 신청함."}
+{"article_id": "DAON-HR-08", "split": "train", "paragraph": "반차는 오전 반차와 오후 반차로 나뉨. 오전 반차는 14시에 출근함."}
+{"article_id": "DAON-IT-05", "split": "train", "paragraph": "USB 저장장치는 보안팀이 등록한 기기만 씀. 미등록 USB는 읽기도 막음."}
+{"article_id": "DAON-FIN-05", "split": "train", "paragraph": "국내 출장 식대는 하루 3만 원임. 아침만 먹은 날은 식대의 3분의 1을 줌."}
+{"article_id": "DAON-SEC-04", "split": "train", "paragraph": "평일 건물 출입은 7시부터 22시까지임. 그 밖 시간은 당직 보안 확인이 필요함."}
+{"article_id": "DAON-OPS-04", "split": "train", "paragraph": "빔프로젝터는 총무 창고에서 빌림. 반납은 당일 18시까지임."}
+{"article_id": "DAON-PRD-05", "split": "train", "paragraph": "배포 실패 시 롤백은 15분 안에 시작함. 롤백 결정은 당직 개발 리더가 함."}
+{"article_id": "DAON-PRD-06", "split": "train", "paragraph": "장애 2등급은 핵심 기능 일부가 멈춘 경우임. 2등급은 30분 안에 상황방에 알림."}
+{"article_id": "DAON-HR-09", "split": "train", "paragraph": "경조사 화환은 회사 명의로 보냄. 신청은 총무팀에 이틀 전까지 함."}
+{"article_id": "DAON-IT-06", "split": "train", "paragraph": "업무 메일 보관 기간은 3년임. 퇴사자의 메일함은 30일 뒤 닫음."}
+{"article_id": "DAON-FIN-06", "split": "train", "paragraph": "법인카드 월 한도는 200만 원임. 한도를 넘기려면 본부장 사전 승인이 필요함."}
+{"article_id": "DAON-SEC-05", "split": "train", "paragraph": "방문 주차는 지하 2층만 씀. 방문 차량은 경비실에 번호를 남김."}
+{"article_id": "DAON-OPS-05", "split": "train", "paragraph": "사무용품 창고는 평일 10시와 15시에만 염. 급하면 총무팀 당직에게 요청함."}
+{"article_id": "DAON-PRD-07", "split": "train", "paragraph": "필수 리뷰어는 저장소마다 2명임. 작성자는 필수 리뷰어가 될 수 없음."}
+{"article_id": "DAON-HR-10", "split": "train", "paragraph": "건강검진은 연 1회 지원함. 결과는 본인만 인사 시스템에 올림."}
+{"article_id": "DAON-IT-07", "split": "train", "paragraph": "공용 회의 노트북은 안내 데스크에서 빌림. 반납은 대여 당일 안에 함."}
+{"article_id": "DAON-HR-31", "split": "pref", "paragraph": "난임 휴가와 별도로 배우자 검진 동행은 연 2회까지 인정함. 사전 신청은 인사팀에 함."}
+{"article_id": "DAON-HR-32", "split": "pref", "paragraph": "경조 화환 대신 조화는 보내지 않음. 조의금 안내는 총무팀이 당일 오후에 함."}
+{"article_id": "DAON-IT-31", "split": "pref", "paragraph": "업무 노트북 반출 신청은 전날까지 함. 당일 신청은 팀장과 보안팀이 같이 봄."}
+{"article_id": "DAON-IT-32", "split": "pref", "paragraph": "사내 위키 초안은 작성 팀만 봄. 공개 전환은 문서 소유자가 함."}
+{"article_id": "DAON-FIN-31", "split": "pref", "paragraph": "야근 교통비는 23시 이후 퇴근에만 줌. 영수증 없이 앱 기록으로 신청함."}
+{"article_id": "DAON-FIN-32", "split": "pref", "paragraph": "도서 외 유료 강의는 분기 10만 원까지 지원함. 이수는 수료 화면으로 확인함."}
+{"article_id": "DAON-SEC-31", "split": "pref", "paragraph": "출력물은 자리로 바로 가져감. 복합기에 남은 출력물은 총무팀이 저녁에 파쇄함."}
+{"article_id": "DAON-SEC-32", "split": "pref", "paragraph": "외장하드 반출은 암호화 뒤에만 허용함. 암호화 여부는 보안팀이 확인함."}
+{"article_id": "DAON-OPS-31", "split": "pref", "paragraph": "공용 우산은 1층 우산꽂이에서 빌림. 반납은 빌린 다음 출근일까지임."}
+{"article_id": "DAON-OPS-32", "split": "pref", "paragraph": "탕비실 커피머신은 사용 뒤 찌꺼기를 비움. 원두는 매주 월요일에 채움."}
+{"article_id": "DAON-PRD-31", "split": "pref", "paragraph": "장애 3등급은 우회가 되는 성능 저하임. 3등급은 2시간 안에 상황방에 알림."}
+{"article_id": "DAON-PRD-32", "split": "pref", "paragraph": "카나리 배포는 전체의 5퍼센트부터 함. 오류율이 1퍼센트를 넘으면 바로 멈춤."}
+{"article_id": "DAON-HR-33", "split": "pref", "paragraph": "재택 중 회의는 카메라를 켜는 것이 기본임. 끄려면 시작 전에 참석자에게 알림."}
+{"article_id": "DAON-IT-33", "split": "pref", "paragraph": "개발용 가상머신 보관은 14일임. 연장이 필요하면 만료 전에 인프라팀에 요청함."}
+{"article_id": "DAON-FIN-33", "split": "pref", "paragraph": "접대 선물은 5만 원 이하만 허용함. 현금성 선물은 받지 않음."}
+{"article_id": "DAON-SEC-33", "split": "pref", "paragraph": "서버 비밀번호 공유는 금고 도구로만 함. 메신저로 비밀번호를 보내지 않음."}
+{"article_id": "DAON-OPS-33", "split": "pref", "paragraph": "법인 차량 반납은 당일 20시까지임. 지연되면 총무팀에 미리 알림."}
+{"article_id": "DAON-PRD-33", "split": "pref", "paragraph": "핫픽스 배포 창은 평일 11시와 16시임. 그 밖 시간은 장애 대응만 허용함."}
+{"article_id": "DAON-HR-34", "split": "pref", "paragraph": "휴직 복귀 면담은 복귀 후 5영업일 안에 함. 면담은 인사팀과 팀장이 같이 함."}
+{"article_id": "DAON-IT-34", "split": "pref", "paragraph": "운영 DB 조회는 읽기 전용 계정만 씀. 쓰기 권한은 변경 창에서만 염."}
+{"article_id": "DAON-HR-13", "split": "val", "paragraph": "가족돌봄 휴가는 연 10일임. 증빙은 사용 후 5일 안에 냄."}
+{"article_id": "DAON-HR-14", "split": "val", "paragraph": "포상 휴가는 우수 과제 1건당 2일임. 사용은 포상일부터 6개월 안에 함."}
+{"article_id": "DAON-IT-13", "split": "val", "paragraph": "개발 DB 접속은 신청 후 1시간 안에 열어 줌. 권한은 당일 자정에 닫힘."}
+{"article_id": "DAON-IT-14", "split": "val", "paragraph": "사내 메신저 상태 메시지는 자리 비움 사유를 적음. 허위 온라인 표시는 금지함."}
+{"article_id": "DAON-FIN-12", "split": "val", "paragraph": "도서 구매는 월 5만 원까지 지원함. 구매 목록은 다음 달 3일까지 냄."}
+{"article_id": "DAON-FIN-13", "split": "val", "paragraph": "야근 식대는 20시 이후 근무 시 1만 원임. 법인카드로만 결제함."}
+{"article_id": "DAON-SEC-12", "split": "val", "paragraph": "보안 서약서는 입사 당일에 냄. 미제출이면 계정 발급을 보류함."}
+{"article_id": "DAON-OPS-12", "split": "val", "paragraph": "택배 보관은 도착 후 3일임. 기간이 지나면 반송함."}
+{"article_id": "DAON-PRD-12", "split": "val", "paragraph": "실험 배포는 스테이징에서 먼저 함. 스테이징 없이 운영에 올리지 않음."}
+{"article_id": "DAON-SEC-13", "split": "val", "paragraph": "보안 교육은 반기마다 1회 이수함. 미이수자는 다음 달 권한이 줄어듦."}
+{"article_id": "DAON-HR-23", "split": "eval", "paragraph": "난임 치료 휴가는 연 3일임. 신청은 사용 전날까지 인사팀에 함."}
+{"article_id": "DAON-HR-24", "split": "eval", "paragraph": "경조 휴가 중 형제 결혼은 1일임. 증빙은 청첩장으로 갈음함."}
+{"article_id": "DAON-HR-25", "split": "eval", "paragraph": "재택 중 코어타임은 사무실과 같음. 자리 비움은 메신저에 표시함."}
+{"article_id": "DAON-IT-23", "split": "eval", "paragraph": "백신 검사는 노트북 시동 때 자동으로 함. 검사 실패 시 망 접속을 막음."}
+{"article_id": "DAON-IT-24", "split": "eval", "paragraph": "외부 저장소 토큰은 90일마다 폐기함. 폐기는 저장소 관리자가 함."}
+{"article_id": "DAON-IT-25", "split": "eval", "paragraph": "화면 공유는 사내 회의 도구에서만 함. 개인 원격 프로그램은 쓰지 않음."}
+{"article_id": "DAON-FIN-23", "split": "eval", "paragraph": "해외 출장 숙박비 한도는 1박 18만 원임. 조식 미포함이면 2만 원을 더함."}
+{"article_id": "DAON-FIN-24", "split": "eval", "paragraph": "소액 교통비는 건당 2만 원 이하면 영수증 없이 신청함. 그 이상은 영수증을 붙임."}
+{"article_id": "DAON-FIN-25", "split": "eval", "paragraph": "경조사비 지원은 건당 5만 원임. 같은 직원에게는 연 2회까지 줌."}
+{"article_id": "DAON-SEC-23", "split": "eval", "paragraph": "보안 문서는 책상 위에 펼쳐 두지 않음. 자리를 비우면 잠금 서랍에 넣음."}
+{"article_id": "DAON-SEC-24", "split": "eval", "paragraph": "임시 출입카드는 당일만 유효함. 다음 날 아침 경비실에 반납함."}
+{"article_id": "DAON-SEC-25", "split": "eval", "paragraph": "촬영 장비 반입은 보안팀 사전 신고가 필요함. 신고 없이 들이면 1층에서 보관함."}
+{"article_id": "DAON-OPS-23", "split": "eval", "paragraph": "회의실 다과는 이용 팀이 정리함. 남은 음식은 당일 안에 가져감."}
+{"article_id": "DAON-OPS-24", "split": "eval", "paragraph": "사원증 사진은 입사 후 3일 안에 인사 시스템에 올림. 사진이 없으면 임시 출입증을 줌."}
+{"article_id": "DAON-OPS-25", "split": "eval", "paragraph": "탕비실 전자레인지는 사용 뒤 바로 닦음. 국물 음식은 뚜껑을 덮고 데움."}
+{"article_id": "DAON-PRD-23", "split": "eval", "paragraph": "기능 플래그 삭제는 배포 후 30일 안에 함. 삭제 전 제품 책임자 확인을 받음."}
+{"article_id": "DAON-PRD-24", "split": "eval", "paragraph": "장애 회고는 종료 후 3영업일 안에 올림. 회고에는 재발 방지 조치를 적음."}
+{"article_id": "DAON-PRD-25", "split": "eval", "paragraph": "핫픽스 커밋은 작성자와 리뷰어 이름을 메시지에 남김. 빈 메시지는 받지 않음."}
+{"article_id": "DAON-HR-41", "split": "pref_hard", "paragraph": "장기근속 휴가는 5년 차 3일, 10년 차 7일, 20년 차 15일임. 사용 기한은 발생일부터 1년임. 파견 기간은 근속에 넣지 않음."}
+{"article_id": "DAON-HR-42", "split": "pref_hard", "paragraph": "사내 추천 포상금은 신입 채용 50만 원, 경력 채용 150만 원임. 추천한 사람이 6개월을 근무하면 지급함. 임원 추천은 대상에서 뺌."}
+{"article_id": "DAON-HR-43", "split": "pref_hard", "paragraph": "사내 강사료는 1시간 4만 원, 외부 강사료는 1시간 12만 원임. 강의 자료는 강의 2일 전까지 교육팀에 냄. 수강 인원은 8명 이상이어야 함."}
+{"article_id": "DAON-HR-44", "split": "pref_hard", "paragraph": "전입 직원의 인수인계 기간은 같은 본부 5일, 다른 본부 10일임. 인수인계 문서는 전임자가 작성함. 완료 확인은 새 팀장이 함."}
+{"article_id": "DAON-HR-45", "split": "pref_hard", "paragraph": "성과 면담은 상반기 6월, 하반기 11월에 함. 면담 시간은 1인당 40분임. 결과에 이의가 있으면 14일 안에 인사팀에 냄."}
+{"article_id": "DAON-HR-46", "split": "pref_hard", "paragraph": "단축 근무는 임신 중 하루 2시간, 육아 중 하루 1시간임. 신청서는 시작 7일 전에 냄. 단축 중에는 야근을 시키지 않음."}
+{"article_id": "DAON-HR-47", "split": "pref_hard", "paragraph": "통근버스는 서울 노선 7시, 인천 노선 6시 40분에 출발함. 좌석 신청은 전주 금요일까지 함. 두 번 타지 않으면 좌석을 회수함."}
+{"article_id": "DAON-IT-41", "split": "pref_hard", "paragraph": "서버 백업은 운영 DB 매일, 개발 DB 매주 일요일에 함. 백업본은 운영 35일, 개발 7일 동안 둠. 복구 요청은 인프라팀이 받음."}
+{"article_id": "DAON-IT-42", "split": "pref_hard", "paragraph": "문의 답변 기한은 긴급 1시간, 보통 8시간, 낮음 3일임. 긴급 문의는 전화로만 받음. 담당자는 접수 뒤 바로 정함."}
+{"article_id": "DAON-IT-43", "split": "pref_hard", "paragraph": "화상회의 녹화는 부서 회의 30일, 임원 회의 1년 동안 보관함. 내려받기는 주최자만 함. 외부 공유는 링크 만료일을 7일로 정함."}
+{"article_id": "DAON-IT-44", "split": "pref_hard", "paragraph": "모니터는 개발 직군 2대, 일반 직군 1대를 줌. 교체 주기는 5년임. 파손 신고는 자산팀에 함."}
+{"article_id": "DAON-IT-45", "split": "pref_hard", "paragraph": "무선망은 직원용과 손님용으로 나눔. 손님용 비밀번호는 매일 0시에 바뀜. 직원용은 인증서로 접속함."}
+{"article_id": "DAON-IT-46", "split": "pref_hard", "paragraph": "계정 잠금은 비밀번호를 5번 틀리면 걸림. 일반 계정은 30분 뒤 풀리고 관리자 계정은 보안팀이 풂. 잠금 기록은 6개월 보관함."}
+{"article_id": "DAON-IT-47", "split": "pref_hard", "paragraph": "프린터 용지는 흑백 월 300장, 컬러 월 50장까지 씀. 넘으면 팀장이 추가를 승인함. 대형 출력은 디자인팀에 맡김."}
+{"article_id": "DAON-FIN-41", "split": "pref_hard", "paragraph": "출장 항공권은 비행 6시간 미만 일반석, 6시간 이상 비즈니스석까지 인정함. 예약은 출발 14일 전에 함. 변경 수수료는 회사 사정일 때만 회사가 냄."}
+{"article_id": "DAON-FIN-42", "split": "pref_hard", "paragraph": "계약 결재는 1천만 원 미만 본부장, 1천만 원 이상 대표가 함. 계약서 원본은 법무팀이 보관함. 갱신 검토는 만료 60일 전에 시작함."}
+{"article_id": "DAON-FIN-43", "split": "pref_hard", "paragraph": "자산 폐기 심의는 분기마다 한 번 엶. 장부가 100만 원 이상 자산만 심의에 올림. 폐기 대금은 잡수익으로 처리함."}
+{"article_id": "DAON-FIN-44", "split": "pref_hard", "paragraph": "급여일은 매달 25일이고 휴일이면 앞당김. 상여는 6월과 12월에 줌. 급여 명세 정정은 지급 후 10일 안에 요청함."}
+{"article_id": "DAON-FIN-45", "split": "pref_hard", "paragraph": "회식비는 1인당 점심 2만 원, 저녁 4만 원까지 인정함. 주류는 전체 금액의 30퍼센트를 넘기지 않음. 정산은 다음 주 수요일까지 함."}
+{"article_id": "DAON-FIN-46", "split": "pref_hard", "paragraph": "자가용 출장비는 휘발유 1킬로미터 250원, 전기차 1킬로미터 120원임. 통행료는 따로 줌. 주차비는 하루 1만 원까지 인정함."}
+{"article_id": "DAON-FIN-47", "split": "pref_hard", "paragraph": "거래처 대금은 중소기업 15일, 그 밖 기업 45일 안에 줌. 지급 정지는 자금팀장이 정함. 선급금은 계약금의 20퍼센트까지임."}
+{"article_id": "DAON-SEC-41", "split": "pref_hard", "paragraph": "출입 등급은 A 전 구역, B 사무 구역, C 로비로 나눔. 등급 변경은 부서장이 요청함. C 등급은 안내 직원과 함께 다님."}
+{"article_id": "DAON-SEC-42", "split": "pref_hard", "paragraph": "CCTV 영상은 로비 30일, 서버실 90일 동안 보관함. 열람 신청은 보안팀장이 승인함. 복사본은 경찰 요청이 있을 때만 줌."}
+{"article_id": "DAON-SEC-43", "split": "pref_hard", "paragraph": "소방 훈련은 봄 4월, 가을 10월에 함. 훈련 참여율은 80퍼센트를 넘겨야 함. 층마다 대피 안내자를 2명 둠."}
+{"article_id": "DAON-SEC-44", "split": "pref_hard", "paragraph": "보안 교육은 신규 직원 입사 첫 주, 기존 직원 매년 3월에 받음. 시험은 70점 이상이면 통과임. 떨어지면 2주 안에 다시 봄."}
+{"article_id": "DAON-SEC-45", "split": "pref_hard", "paragraph": "기밀 문서는 1급 금고, 2급 잠금 캐비닛에 둠. 1급 열람은 대표 승인이 필요함. 열람 기록은 매달 감사팀이 확인함."}
+{"article_id": "DAON-SEC-46", "split": "pref_hard", "paragraph": "악성 메일 신고는 신고 단추로 함. 링크를 눌렀으면 5분 안에 망을 끊음. 모의 훈련은 두 달에 한 번 함."}
+{"article_id": "DAON-SEC-47", "split": "pref_hard", "paragraph": "반입 노트북은 하루용 파란 표, 장기용 빨간 표를 붙임. 장기용은 최대 3개월임. 표는 나갈 때 안내 데스크에 돌려줌."}
+{"article_id": "DAON-OPS-41", "split": "pref_hard", "paragraph": "구내식당은 점심 11시 30분, 저녁 17시 30분에 염. 식권은 한 장 5천 원임. 손님 식권은 총무팀에서 받음."}
+{"article_id": "DAON-OPS-42", "split": "pref_hard", "paragraph": "사무실 온도는 여름 26도, 겨울 20도로 맞춤. 조절은 층 관리자만 함. 개인 난로는 금지함."}
+{"article_id": "DAON-OPS-43", "split": "pref_hard", "paragraph": "창고 반출은 소형 물품 담당자, 대형 물품 창고장이 승인함. 반출증은 2부 만듦. 재고 조사는 매월 마지막 날에 함."}
+{"article_id": "DAON-OPS-44", "split": "pref_hard", "paragraph": "사무실 이전 신청은 10명 미만 2주 전, 10명 이상 6주 전에 함. 이삿짐 상자는 한 사람에 4개 줌. 이전 뒤 청소는 기존 팀이 함."}
+{"article_id": "DAON-OPS-45", "split": "pref_hard", "paragraph": "우편물은 등기 하루 2번, 일반 하루 1번 나눠 줌. 해외 발송은 15시 전에 맡김. 개인 우편은 받지 않음."}
+{"article_id": "DAON-OPS-46", "split": "pref_hard", "paragraph": "휴게실 안마의자는 1회 20분 씀. 예약은 하루 2번까지 함. 고장은 시설팀에 알림."}
+{"article_id": "DAON-OPS-47", "split": "pref_hard", "paragraph": "행사장 대관은 사내 행사 무료, 외부 행사 하루 80만 원임. 음향 장비는 3일 전에 신청함. 취소는 전날까지 받음."}
+{"article_id": "DAON-PRD-41", "split": "pref_hard", "paragraph": "앱 심사 제출은 iOS 월요일, 안드로이드 수요일에 함. 제출 담당은 출시 관리자임. 심사에서 떨어지면 24시간 안에 다시 냄."}
+{"article_id": "DAON-PRD-42", "split": "pref_hard", "paragraph": "테스트 커버리지는 핵심 모듈 85퍼센트, 일반 모듈 60퍼센트를 넘겨야 함. 못 넘기면 병합을 막음. 예외는 기술 리더가 허가함."}
+{"article_id": "DAON-PRD-43", "split": "pref_hard", "paragraph": "API 호출 한도는 무료 고객 분당 60회, 유료 고객 분당 600회임. 한도를 넘으면 429를 돌려줌. 한도 변경은 제품팀이 정함."}
+{"article_id": "DAON-PRD-44", "split": "pref_hard", "paragraph": "버그 수정 기한은 치명 1일, 주요 5일, 사소 다음 배포까지임. 재현 절차는 신고자가 적음. 닫은 버그는 QA가 다시 확인함."}
+{"article_id": "DAON-PRD-45", "split": "pref_hard", "paragraph": "데이터 모델 변경은 설계 회의를 거침. 회의는 화요일 10시에 엶. 열 삭제는 두 번의 배포에 걸쳐 함."}
+{"article_id": "DAON-PRD-46", "split": "pref_hard", "paragraph": "고객 인터뷰는 신규 기능 5명, 기존 기능 개선 3명에게 함. 사례비는 한 사람에 3만 원임. 녹음은 동의서를 받은 뒤에 함."}
+{"article_id": "DAON-PRD-47", "split": "pref_hard", "paragraph": "접속 기록은 원본 14일, 집계본 2년 동안 둠. 원본 조회는 당직자만 함. 집계는 매일 새벽 3시에 돎."}
+{"article_id": "DAON-HR-51", "split": "val_hard", "paragraph": "학자금 지원은 고등학생 연 100만 원, 대학생 연 400만 원임. 신청은 3월과 9월에 받음. 성적 증명서를 함께 냄."}
+{"article_id": "DAON-HR-52", "split": "val_hard", "paragraph": "명예퇴직 위로금은 15년 이상 12개월분, 20년 이상 18개월분임. 접수는 10월 한 달 동안 받음. 심사는 인사위원회가 함."}
+{"article_id": "DAON-IT-51", "split": "val_hard", "paragraph": "클라우드 비용 알림은 예산의 70퍼센트에서 팀장, 90퍼센트에서 본부장에게 감. 100퍼센트가 되면 새 자원 생성을 막음. 예산은 분기마다 다시 정함."}
+{"article_id": "DAON-IT-52", "split": "val_hard", "paragraph": "소프트웨어 설치 요청은 목록 안 제품 당일, 목록 밖 제품 5일 안에 처리함. 목록은 매달 1일에 고침. 라이선스 비용은 요청 부서가 냄."}
+{"article_id": "DAON-FIN-51", "split": "val_hard", "paragraph": "연구 재료비는 건당 300만 원 이하 연구소장, 그 이상 재무이사가 승인함. 견적서는 2곳에서 받음. 남은 재료는 연구지원팀에 반납함."}
+{"article_id": "DAON-FIN-52", "split": "val_hard", "paragraph": "기부금은 연 매출의 1퍼센트 안에서 씀. 1천만 원 이상 기부는 이사회가 정함. 영수증은 연말에 한꺼번에 받음."}
+{"article_id": "DAON-SEC-51", "split": "val_hard", "paragraph": "비상 연락망은 월요일마다 고침. 1차 연락은 팀장, 2차 연락은 본부장이 받음. 응답이 10분 넘게 없으면 다음 사람에게 전화함."}
+{"article_id": "DAON-SEC-52", "split": "val_hard", "paragraph": "열쇠는 일반 열쇠 2벌, 마스터 열쇠 1벌만 만듦. 마스터 열쇠는 보안실장이 가짐. 분실하면 자물쇠를 48시간 안에 바꿈."}
+{"article_id": "DAON-OPS-51", "split": "val_hard", "paragraph": "정수기 필터는 냉수 3개월, 얼음 6개월마다 바꿈. 교체는 렌탈 업체가 함. 물맛이 이상하면 시설팀에 알림."}
+{"article_id": "DAON-OPS-52", "split": "val_hard", "paragraph": "사내 도서는 일반 도서 14일, 잡지 3일 동안 빌림. 연체하면 연체 일수만큼 대출을 막음. 새 책 신청은 매월 10일에 마감함."}
+{"article_id": "DAON-PRD-51", "split": "val_hard", "paragraph": "번역 검수는 영어 2명, 일본어 1명이 함. 화면 글자는 출시 9일 전에 고정함. 용어집은 문서팀이 고침."}
+{"article_id": "DAON-PRD-52", "split": "val_hard", "paragraph": "장애 보상은 1시간 이상 멈춤 요금 10퍼센트, 4시간 이상 멈춤 요금 30퍼센트를 돌려줌. 신청은 장애 뒤 30일 안에 받음. 점검 시간은 보상에서 뺌."}
+{"article_id": "DAON-HR-61", "split": "eval_hard", "paragraph": "해외 파견 수당은 아시아 월 80만 원, 유럽 월 130만 원임. 파견 기간은 2년을 넘기지 않음. 귀국 휴가는 10일을 줌."}
+{"article_id": "DAON-HR-62", "split": "eval_hard", "paragraph": "자격증 응시료는 기사 전액, 기술사 절반을 지원함. 합격 축하금은 20만 원임. 같은 시험은 두 번까지만 지원함."}
+{"article_id": "DAON-HR-63", "split": "eval_hard", "paragraph": "당직 다음 날은 평일 당직 오전, 휴일 당직 하루를 쉼. 당직비는 1회 6만 원임. 당직 순서는 총무팀이 짬."}
+{"article_id": "DAON-HR-64", "split": "eval_hard", "paragraph": "채용 면접은 실무 면접 60분, 임원 면접 30분으로 함. 결과는 면접 뒤 1주 안에 알림. 면접비는 지방 거주자에게만 5만 원을 줌."}
+{"article_id": "DAON-HR-65", "split": "eval_hard", "paragraph": "복지 포인트는 사원 연 100점, 과장 이상 연 150점임. 쓰지 않은 포인트는 12월 31일에 사라짐. 퇴사하면 남은 달만큼 되돌려 받음."}
+{"article_id": "DAON-IT-61", "split": "eval_hard", "paragraph": "원격 접속은 국내 인증 앱, 해외 보안 열쇠로 함. 접속은 9시간 뒤 끊김. 접속 허가는 부서장이 함."}
+{"article_id": "DAON-IT-62", "split": "eval_hard", "paragraph": "메일 첨부는 사내 50MB, 사외 20MB까지 보냄. 더 큰 파일은 전송함을 씀. 전송함 파일은 5일 뒤 지워짐."}
+{"article_id": "DAON-IT-63", "split": "eval_hard", "paragraph": "시스템 점검은 정기 점검 셋째 주 토요일, 긴급 점검 하루 전 공지 뒤에 함. 점검 창은 새벽 1시부터 4시까지임. 점검 결과는 운영팀이 올림."}
+{"article_id": "DAON-IT-64", "split": "eval_hard", "paragraph": "업무용 휴대전화는 영업팀 전원, 개발팀 당직자에게만 줌. 통신비는 월 7만 원까지 냄. 기기는 3년 뒤 반납함."}
+{"article_id": "DAON-IT-65", "split": "eval_hard", "paragraph": "소스 저장소 권한은 정직원 쓰기, 협력사 읽기로 줌. 권한은 90일 동안 쓰지 않으면 거둠. 삭제 권한은 저장소 주인만 가짐."}
+{"article_id": "DAON-FIN-61", "split": "eval_hard", "paragraph": "택시비는 23시 이후 전액, 21시부터 23시까지 절반을 인정함. 앱 결제 내역을 붙임. 같은 방향이면 함께 탐."}
+{"article_id": "DAON-FIN-62", "split": "eval_hard", "paragraph": "투자 심사는 5억 원 미만 월 1회, 5억 원 이상 수시로 엶. 심사 자료는 회의 3영업일 전에 냄. 반려된 안건은 6개월 뒤 다시 냄."}
+{"article_id": "DAON-FIN-63", "split": "eval_hard", "paragraph": "재고 손실은 1퍼센트 이하 팀장, 1퍼센트 초과 감사실에 보고함. 보고서는 발견 다음 날까지 냄. 손실액은 부서 비용으로 처리함."}
+{"article_id": "DAON-FIN-64", "split": "eval_hard", "paragraph": "외화 환전은 달러 기준 환율, 엔화 송금 환율로 정산함. 환율은 결제일 것을 씀. 남은 외화는 5일 안에 재무팀에 돌려줌."}
+{"article_id": "DAON-FIN-65", "split": "eval_hard", "paragraph": "광고비 집행은 온라인 마케팅팀, 오프라인 홍보팀이 맡음. 월 집행액은 2천만 원을 넘기지 않음. 효과 보고는 집행 다음 달 5일에 함."}
+{"article_id": "DAON-SEC-61", "split": "eval_hard", "paragraph": "출입문은 정문 24시간, 후문 20시까지 염. 후문이 닫힌 뒤에는 정문으로 다님. 문이 고장 나면 시설팀을 부름."}
+{"article_id": "DAON-SEC-62", "split": "eval_hard", "paragraph": "물품 검색은 출근 때 임의 5명, 퇴근 때 전원에게 함. 거부하면 보안실로 안내함. 검색 기록은 60일 동안 둠."}
+{"article_id": "DAON-SEC-63", "split": "eval_hard", "paragraph": "암호 길이는 일반 계정 10자, 관리자 계정 16자 이상으로 함. 앞서 쓴 암호 4개는 다시 쓰지 못함. 암호 저장은 사내 금고 앱에 함."}
+{"article_id": "DAON-SEC-64", "split": "eval_hard", "paragraph": "사고 보고는 개인정보 유출 1시간, 기기 분실 4시간 안에 함. 첫 보고는 전화로 함. 최종 보고서는 보안팀이 2주 안에 냄."}
+{"article_id": "DAON-SEC-65", "split": "eval_hard", "paragraph": "협력사 직원은 흰 조끼, 공사 인원은 노란 조끼를 입음. 조끼는 경비실에서 받음. 작업은 18시에 끝냄."}
+{"article_id": "DAON-OPS-61", "split": "eval_hard", "paragraph": "회의실 의자는 대회의실 20개, 소회의실 6개를 둠. 추가 의자는 창고에서 가져옴. 배치를 바꾸면 끝나고 되돌림."}
+{"article_id": "DAON-OPS-62", "split": "eval_hard", "paragraph": "화분 물 주기는 창가 주 2회, 복도 주 1회임. 물은 청소 담당이 줌. 시든 화분은 매달 말에 바꿈."}
+{"article_id": "DAON-OPS-63", "split": "eval_hard", "paragraph": "분리수거는 종이 월요일, 플라스틱 목요일에 내놓음. 유리는 지하 수거함에 바로 버림. 큰 폐기물은 스티커를 붙임."}
+{"article_id": "DAON-OPS-64", "split": "eval_hard", "paragraph": "공용 차량은 승용차 5대, 승합차 2대임. 주유는 반 이하로 떨어지면 함. 사고가 나면 보험사보다 총무팀에 먼저 알림."}
+{"article_id": "DAON-OPS-65", "split": "eval_hard", "paragraph": "안내 방송은 정기 방송 9시, 임시 방송 수시로 함. 원고는 홍보팀이 씀. 방송 길이는 1분을 넘기지 않음."}
+{"article_id": "DAON-PRD-61", "split": "eval_hard", "paragraph": "가격 변경 공지는 인상 30일 전, 인하 3일 전에 함. 공지는 메일과 앱 알림으로 보냄. 기존 구독자는 다음 결제부터 적용함."}
+{"article_id": "DAON-PRD-62", "split": "eval_hard", "paragraph": "성능 기준은 첫 화면 2초, 검색 결과 1초 안에 뜨는 것임. 기준을 어기면 출시를 미룸. 측정은 품질팀이 매주 함."}
+{"article_id": "DAON-PRD-63", "split": "eval_hard", "paragraph": "모델 재학습은 추천 모델 매주, 검색 모델 매달 함. 새 모델은 이틀 동안 시험 운영함. 되돌리기는 당직자가 정함."}
+{"article_id": "DAON-PRD-64", "split": "eval_hard", "paragraph": "고객 등급은 월 결제 10만 원 이상 은, 50만 원 이상 금으로 나눔. 등급은 매달 1일에 다시 셈. 금 등급은 전담 상담원을 둠."}
+{"article_id": "DAON-PRD-65", "split": "eval_hard", "paragraph": "문서 번역 요청은 급한 건 2일, 보통 건 7일 안에 끝냄. 요청서는 번역 게시판에 올림. 전문 용어는 요청자가 따로 적음."}

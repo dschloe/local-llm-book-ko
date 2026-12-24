@@ -1,0 +1,10 @@
+.venv/
+.env
+data/keys.json
+data/audit.jsonl
+data/audit.tail
+data/audit.jsonl.lock
+data/*.tmp
+data/*.lock
+__pycache__/
+.pytest_cache/

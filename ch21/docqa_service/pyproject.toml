@@ -1,0 +1,22 @@
+[project]
+name = "docqa-service"
+version = "0.1.0"
+description = "폐쇄망 문서 질의응답 서비스"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.32",
+    "httpx>=0.27",
+    "pydantic>=2.9",
+    "pytest>=8.0",
+    "qdrant-client>=1.12",
+    "kiwipiepy>=0.20",
+    "numpy>=2.1",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

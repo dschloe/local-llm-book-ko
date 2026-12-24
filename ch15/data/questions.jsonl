@@ -1,0 +1,42 @@
+{"id": "Q01", "question": "연차를 쓰려면 며칠 전에 어디에 신청하나", "gold_ids": ["R01"], "qtype": "paraphrase", "department": "인사"}
+{"id": "Q02", "question": "아파서 나흘 쉬면 무엇을 제출해야 하나", "gold_ids": ["R02"], "qtype": "confusable", "department": "인사"}
+{"id": "Q03", "question": "부모님이 돌아가시면 휴가는 며칠이고 연차에서 빠지나", "gold_ids": ["R03"], "qtype": "confusable", "department": "인사"}
+{"id": "Q04", "question": "집에서 일할 때 메신저 응답 시간은 언제인가", "gold_ids": ["R05"], "qtype": "confusable", "department": "인사"}
+{"id": "Q05", "question": "출근 시각을 8시로 바꾸고 싶다", "gold_ids": ["R06"], "qtype": "confusable", "department": "인사"}
+{"id": "Q06", "question": "지방에 하루 다녀오는 출장은 언제까지 신청하나", "gold_ids": ["R08"], "qtype": "confusable", "department": "인사"}
+{"id": "Q07", "question": "해외에 나가기 전에 보안 교육이 필요한가", "gold_ids": ["R09"], "qtype": "confusable", "department": "인사"}
+{"id": "Q08", "question": "숙박비 한도와 출장비 정산 기한은", "gold_ids": ["R15"], "qtype": "confusable", "department": "재무"}
+{"id": "Q09", "question": "밤 열 시 넘어 택시비를 받을 수 있나", "gold_ids": ["R16"], "qtype": "confusable", "department": "재무"}
+{"id": "Q10", "question": "저녁 여덟 시 이후 남으면 식대는 어떻게 받나", "gold_ids": ["R21"], "qtype": "confusable", "department": "재무"}
+{"id": "Q11", "question": "비밀번호는 몇 글자이고 얼마나 자주 바꾸나", "gold_ids": ["R26"], "qtype": "confusable", "department": "정보보안"}
+{"id": "Q12", "question": "메일 로그인할 때 휴대전화 인증을 켜야 하나", "gold_ids": ["R27"], "qtype": "confusable", "department": "정보보안"}
+{"id": "Q13", "question": "회사 노트북을 집으로 가져가려면 무엇이 필요한가", "gold_ids": ["R33"], "qtype": "confusable", "department": "정보보안"}
+{"id": "Q14", "question": "USB로 파일을 빼도 되나", "gold_ids": ["R34"], "qtype": "confusable", "department": "정보보안"}
+{"id": "Q15", "question": "업무 파일을 개인 클라우드에 올려도 되나", "gold_ids": ["R36"], "qtype": "confusable", "department": "정보보안"}
+{"id": "Q16", "question": "DT-HR-001 조항의 반차 단위는 어떻게 되나", "gold_ids": ["R01"], "qtype": "id_lookup", "department": "인사"}
+{"id": "Q17", "question": "DT-FN-003 규정에서 카드 분실 신고는 어디에 하나", "gold_ids": ["R17"], "qtype": "id_lookup", "department": "재무"}
+{"id": "Q18", "question": "DT-IT-002가 금지하는 행동은 무엇인가", "gold_ids": ["R26"], "qtype": "id_lookup", "department": "정보보안"}
+{"id": "Q19", "question": "DT-SEC-001의 반출 기간 상한은", "gold_ids": ["R33"], "qtype": "id_lookup", "department": "정보보안"}
+{"id": "Q20", "question": "DT-GA-002에서 방문객이 혼자 들어가면 안 되는 곳은", "gold_ids": ["R42"], "qtype": "id_lookup", "department": "총무"}
+{"id": "Q21", "question": "DT-LG-001 계약 검토는 며칠 전까지 요청하나", "gold_ids": ["R49"], "qtype": "id_lookup", "department": "법무"}
+{"id": "Q22", "question": "DT-SL-001 견적 유효기간 기본값은", "gold_ids": ["R55"], "qtype": "id_lookup", "department": "영업"}
+{"id": "Q23", "question": "다온ERP 근태 메뉴는 어떤 휴가 신청에 쓰이나", "gold_ids": ["R01"], "qtype": "id_lookup", "department": "인사"}
+{"id": "Q24", "question": "바로페이에서 출장비를 정산하는 기한은", "gold_ids": ["R15"], "qtype": "id_lookup", "department": "재무"}
+{"id": "Q25", "question": "헬프나우 티켓으로 신규 계정을 언제 요청하나", "gold_ids": ["R25"], "qtype": "id_lookup", "department": "정보보안"}
+{"id": "Q26", "question": "세이프박스 공유 링크의 만료일은 며칠인가", "gold_ids": ["R35"], "qtype": "id_lookup", "department": "정보보안"}
+{"id": "Q27", "question": "게이트키퍼에 노트북 반출을 등록해야 하는 경우는", "gold_ids": ["R33"], "qtype": "id_lookup", "department": "정보보안"}
+{"id": "Q28", "question": "DAON-GUEST 망으로 내부 시스템에 들어갈 수 있나", "gold_ids": ["R29"], "qtype": "id_lookup", "department": "정보보안"}
+{"id": "Q29", "question": "인사 부서에서 자녀가 결혼하면 휴가는 며칠인가", "gold_ids": ["R03"], "qtype": "filter", "department": "인사"}
+{"id": "Q30", "question": "재무 부서 기준으로 접대비 1인 한도는 얼마인가", "gold_ids": ["R18"], "qtype": "filter", "department": "재무"}
+{"id": "Q31", "question": "총무 쪽으로 방문객 주차는 몇 시간 무료인가", "gold_ids": ["R43"], "qtype": "filter", "department": "총무"}
+{"id": "Q32", "question": "영업 자료 중 가격표를 외부 미팅에서 어떻게 다루나", "gold_ids": ["R58"], "qtype": "filter", "department": "영업"}
+{"id": "Q33", "question": "어린아이를 돌보느라 일을 길게 쉬려면 언제 어디에 내나", "gold_ids": ["R04"], "qtype": "paraphrase", "department": "인사"}
+{"id": "Q34", "question": "정해진 근무 뒤에 더 남아 일하려면 누구 허락이 먼저인가", "gold_ids": ["R07"], "qtype": "paraphrase", "department": "인사"}
+{"id": "Q35", "question": "회사를 그만둘 때 마지막 출근날 돌려줄 물건은 무엇인가", "gold_ids": ["R12"], "qtype": "paraphrase", "department": "인사"}
+{"id": "Q36", "question": "부서 돈의 쓰임새를 바꾸려면 어느 조직의 허락이 필요한가", "gold_ids": ["R20"], "qtype": "paraphrase", "department": "재무"}
+{"id": "Q37", "question": "바깥에서 사내 시스템에 들어가려면 무엇을 켜나", "gold_ids": ["R28"], "qtype": "paraphrase", "department": "정보보안"}
+{"id": "Q38", "question": "모니터 앞을 잠깐 떠나면 어떻게 하나", "gold_ids": ["R37"], "qtype": "paraphrase", "department": "정보보안"}
+{"id": "Q39", "question": "도장이 찍힌 계약 종이는 몇 해 동안 어디에 두나", "gold_ids": ["R45"], "qtype": "paraphrase", "department": "총무"}
+{"id": "Q40", "question": "회사 도장을 건물 밖으로 가져가도 되나", "gold_ids": ["R50"], "qtype": "paraphrase", "department": "법무"}
+{"id": "Q41", "question": "남의 이미지나 문장을 강의에 넣으려면 무엇을 먼저 보나", "gold_ids": ["R54"], "qtype": "paraphrase", "department": "법무"}
+{"id": "Q42", "question": "일이 성사되면 며칠 안에 어디에 올리나", "gold_ids": ["R57"], "qtype": "paraphrase", "department": "영업"}

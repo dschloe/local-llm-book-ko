@@ -1,0 +1,32 @@
+{
+  "rows": [
+    {
+      "num_ctx": 4096,
+      "guard_prompt_eval_count": 0,
+      "gen_prompt_eval_count": 3989,
+      "guard_untruncated_count": 4238,
+      "gen_untruncated_count": 3989,
+      "guard_overflow": true,
+      "gen_overflow": false,
+      "guard_fits": false,
+      "gen_fits": true,
+      "guard_first_line": "",
+      "q_len": 2000,
+      "d_len": 4000
+    },
+    {
+      "num_ctx": 8192,
+      "guard_prompt_eval_count": 4238,
+      "gen_prompt_eval_count": 3989,
+      "guard_untruncated_count": 4238,
+      "gen_untruncated_count": 3989,
+      "guard_overflow": false,
+      "gen_overflow": false,
+      "guard_fits": true,
+      "gen_fits": true,
+      "guard_first_line": "unsafe",
+      "q_len": 2000,
+      "d_len": 4000
+    }
+  ]
+}

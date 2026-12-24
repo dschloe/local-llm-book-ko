@@ -1,0 +1,32 @@
+services:
+  docqa:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    # 바깥에는 열지 않음. 요청은 proxy의 TLS를 거쳐 들어옴
+    expose:
+      - "8000"
+    environment:
+      BASE_URL: http://host.docker.internal:11434/v1
+      MODEL: gemma4:e4b-it-qat
+      EMBED_MODEL: embeddinggemma-2:270m
+      GUARD_MODEL: llama-guard3:1b
+      DATA_DIR: /data
+      SOURCE_DIR: /docs
+      API_KEYS: ${API_KEYS}
+    volumes:
+      - docqa_data:/data
+      - ../../data:/docs:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+  proxy:
+    image: nginx:1.27
+    ports:
+      - "8443:443"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./certs:/etc/nginx/certs:ro
+    depends_on:
+      - docqa
+volumes:
+  docqa_data:

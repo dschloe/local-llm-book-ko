@@ -1,0 +1,60 @@
+[project]
+name = "local-llm-book"
+version = "0.1.0"
+description = "로컬 LLM 개념서 실습 노트북 (장별 서비스는 chNN/<서비스>/ 에 따로 있음)"
+requires-python = ">=3.13,<3.14"
+dependencies = []
+
+[dependency-groups]
+# 모든 노트북 공통
+base = [
+    "jupyterlab>=4.3",
+    "ipykernel>=6.29",
+    "numpy>=2.1",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+    "pydantic>=2.9",
+    "httpx>=0.27",
+    "tqdm>=4.66",
+]
+# PyTorch와 Hugging Face (토큰화, 트랜스포머, 생성)
+hf = [
+    "torch>=2.6",
+    "transformers>=4.50",
+    "tokenizers>=0.21",
+    "sentencepiece>=0.2",
+    "safetensors>=0.4",
+    "accelerate>=1.2",
+]
+# 파인튜닝과 선호 학습 (hf 그룹과 함께 설치함)
+finetune = [
+    "peft>=0.13",
+    "trl>=0.12",
+    "datasets>=3.0",
+    "bitsandbytes>=0.45",
+]
+# 벡터 검색과 RAG
+rag = [
+    "faiss-cpu>=1.9",
+    "qdrant-client>=1.12",
+    "pypdf>=5.0",
+    "kiwipiepy>=0.20",
+]
+# API 서비스, MCP, 테스트
+service = [
+    "fastapi>=0.115",
+    "uvicorn>=0.32",
+    "mcp>=1.2",
+    "pytest>=8.0",
+]
+
+[tool.uv]
+default-groups = ["base"]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu128", marker = "sys_platform == 'win32' or sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true

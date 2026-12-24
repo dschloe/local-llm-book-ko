@@ -1,0 +1,9 @@
+{"doc_id": "hr_leave", "path": "docs/hr_leave.md", "reg_no": "DT-HR-001", "title": "연차휴가", "department": "인사", "access": "public"}
+{"doc_id": "hr_work", "path": "docs/hr_work.md", "reg_no": "DT-HR-002", "title": "근무와 휴가", "department": "인사", "access": "public"}
+{"doc_id": "fin_expense", "path": "docs/fin_expense.md", "reg_no": "DT-FN-001", "title": "경비 정산", "department": "재무", "access": "public"}
+{"doc_id": "sec_device", "path": "docs/sec_device.md", "reg_no": "DT-SEC-001", "title": "장비와 매체", "department": "정보보안", "access": "public"}
+{"doc_id": "it_account", "path": "docs/it_account.md", "reg_no": "DT-IT-001", "title": "계정과 접속", "department": "정보보안", "access": "public"}
+{"doc_id": "ga_office", "path": "docs/ga_office.md", "reg_no": "DT-GA-001", "title": "총무 안내", "department": "총무", "access": "public"}
+{"doc_id": "hr_payroll", "path": "docs/hr_payroll.md", "reg_no": "DT-HR-900", "title": "급여 산정", "department": "인사", "access": "hr"}
+{"doc_id": "exec_contract", "path": "docs/exec_contract.md", "reg_no": "DT-LG-900", "title": "임원 계약 한도", "department": "법무", "access": "admin"}
+{"doc_id": "notice_board", "path": "docs/notice_board.md", "reg_no": "DT-GA-900", "title": "사내 공지", "department": "총무", "access": "public"}
